@@ -58,11 +58,10 @@
       <a class="brand" href="#">Benim Dünyam.</a>
       <nav>
         <a href="#hakkimda">Hakkımda</a>
-        <a href="#galeri">Galerim</a>
         <a href="#iletisim">İletişim</a>
       </nav>
     </header>
-
+ 
     <main>
       <section class="hero">
         <div>
