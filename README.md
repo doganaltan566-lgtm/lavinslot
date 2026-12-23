@@ -71,7 +71,7 @@
           <p>Ben [Lavin]. Burası oynadığım siteleri size sunduğum dünyam.Takip ettiğiniz için teşşekür ederim</p>
           <a class="button" href="#Siteler">Siteler</a>
         </div>
-        <img class="hero-img" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85" alt="Gün doğumunda sakin doğa manzarası">
+        <img class="hero-img" src="[https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85]" alt="Benım Güzelliğimin Manzarası">
       </section>
 
       <section id="Siteler">
@@ -89,7 +89,7 @@
         <div class="eyebrow">BOL SANS DİLE KENDİNE</div>
         <h2>İletişimde kalalım.</h2>
         <p>Aşağıdakı E posta adresine mail atabılırsın.</p>
-        <a class="button" href="mailto:pelnk823@gmail.com">Bana ulaş</a>
+        <a class="button" href="mailto:t.me/lavinlive">Bana ulaş</a>
       </section>
     </main>
   </div>
