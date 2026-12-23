@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Kişisel web sitem">
-  <title>Merhaba, Benim Dünyam</title>
+  <title>Merhaba, Slot Dünyama Hoşgeldiniz</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -67,43 +67,29 @@
       <section class="hero">
         <div>
           <div class="eyebrow">Merhaba, hoş geldin</div>
-          <h1>Küçük anlar,<br>güzel hikâyeler.</h1>
-          <p>Ben [Adın]. Burası kendimi, ilgi alanlarımı ve sevdiğim anları paylaştığım küçük dünyam. Ziyaret ettiğin için teşekkür ederim.</p>
-          <a class="button" href="#hakkimda">Beni tanı</a>
+          <h1>Farklı sitelerde<br>güzel hikâyeler yazacağız</h1>
+          <p>Ben [Lavin]. Burası oynadığım siteleri size sunduğum dünyam.Takip ettiğiniz için teşşekür ederim</p>
+          <a class="button" href="#Siteler">Siteler</a>
         </div>
         <img class="hero-img" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85" alt="Gün doğumunda sakin doğa manzarası">
       </section>
 
-      <section id="hakkimda">
+      <section id="Siteler">
         <div class="about">
-          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=85" alt="Portre fotoğrafı örneği">
+          <img src="<a href="https://ibb.co/Lz02zC57"><img src="https://i.ibb.co/GvdbvVTS/278b30d7-c3b2-4db3-a6a7-43b55688a581.jpg" alt="278b30d7-c3b2-4db3-a6a7-43b55688a581" border="0" /></a>" alt="Portre fotoğrafı örneği">
           <div>
-            <div class="eyebrow">Biraz benden</div>
-            <h2>Hakkımda</h2>
-            <p>Merhaba! Ben [Adın]. Yeni yerler keşfetmeyi, fotoğraf çekmeyi, güzel kitapları ve hayatın içindeki küçük mutlulukları seviyorum.</p>
-            <p>Bu siteyi kendimi ve sevdiğim şeyleri paylaşmak için hazırladım. Buradaki yazıları ve fotoğrafları dilediğin gibi kendi hikâyene göre değiştirebilirsin.</p>
+            <div class="eyebrow">Bu Siteler Benim Onayımdan Geçmiştir</div>
+            <h2>Siteler</h2>
+            <p>Site linkleri gelecek</p>
+            <p>Site linkleri gelecek</p>
           </div>
         </div>
       </section>
-
-      <section id="galeri">
-        <div class="section-head">
-          <div class="eyebrow">Seçtiğim kareler</div>
-          <h2>Fotoğraf Galerim</h2>
-          <p>Güzel bulduğum yerlerden ve anlardan küçük bir seçki.</p>
-        </div>
-        <div class="gallery">
-          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=85" alt="Dağ gölü manzarası">
-          <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=800&q=85" alt="Gün batımı">
-          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=85" alt="Orman yolu">
-        </div>
-      </section>
-
       <section id="iletisim" class="contact">
-        <div class="eyebrow">Bir merhaba de</div>
+        <div class="eyebrow">BOL SANS DİLE KENDİNE</div>
         <h2>İletişimde kalalım.</h2>
-        <p>Benimle iletişime geçmek için aşağıdaki e-posta adresini kendi adresinle değiştir.</p>
-        <a class="button" href="mailto:eposta@example.com">Bana ulaş</a>
+        <p>Aşağıdakı E posta adresine mail atabılırsın.</p>
+        <a class="button" href="mailto:pelnk823@gmail.com">Bana ulaş</a>
       </section>
     </main>
   </div>
