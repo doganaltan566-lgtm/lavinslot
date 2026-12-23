@@ -8,7 +8,7 @@
   <title>Merhaba, Slot Dünyama Hoşgeldiniz</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="[https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap](https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85)" rel="stylesheet">
   <style>
     :root{--ink:#292820;--muted:#777568;--cream:#f7f4ed;--sand:#e9e1d3;--accent:#9b8064}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
